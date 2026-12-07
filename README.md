@@ -65,6 +65,8 @@ No installation required. Open `index.html` in any modern browser:
 open index.html
 ```
 
+Live Demo: https://irfanazad588.github.io/Simple-Product-Dashboard-Project-In-JavaScript/
+
 The app loads immediately and restores any previously saved cart state.
 
 ## Learning Outcomes
